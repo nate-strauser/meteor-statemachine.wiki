@@ -17,7 +17,7 @@
 ========================================
 
 
-The following query in the code offering looks for new fruits that have appeared in the DB:
+The following query in the original code offering looks for new fruits that have appeared in the DB:
   `Fruit.find({'state': 'start'}).observe({ added: fruitStateMachine });`
 
 Initiate your machine with `db.fruit.insert({_id:'apple', state:'start'})` for example
