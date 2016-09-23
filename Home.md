@@ -22,7 +22,7 @@
 ========================================
 
 
-//In the query this query looks for new fruits that have appear in the DB
+In the query this query looks for new fruits that have appear in the DB
   `Fruit.find({'state': 'start'}).observe({ added: fruitStateMachine });`
 
-//initiate with "db.fruit.insert({_id:'apple', state:'start'})""
+Initiate your machine with `db.fruit.insert({_id:'apple', state:'start'})` for example
