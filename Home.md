@@ -9,11 +9,11 @@
 
     FruitSchema = new SimpleSchema({
 
-	state: {
+	 state: {
 		type: String,
 		label: "Value",
 		max: 32
-	},
+	 },
     });
 
     Fruit.attachSchema(FruitSchema);
