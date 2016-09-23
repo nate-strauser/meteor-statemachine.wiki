@@ -16,7 +16,7 @@
 	},
     });
 
-Fruit.attachSchema(FruitSchema);
+    Fruit.attachSchema(FruitSchema);
 
 
 ========================================
