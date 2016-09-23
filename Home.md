@@ -1,20 +1,20 @@
 
-Fruit = new Mongo.Collection('fruit');
+    Fruit = new Mongo.Collection('fruit');
 
-Fruit.allow({
+    Fruit.allow({
 	insert(){return true},
 	update(){return true},
 	remove(){return true}
-});
+    });
 
-FruitSchema = new SimpleSchema({
+    FruitSchema = new SimpleSchema({
 
 	state: {
 		type: String,
 		label: "Value",
 		max: 32
 	},
-});
+    });
 
 Fruit.attachSchema(FruitSchema);
 
@@ -23,8 +23,6 @@ Fruit.attachSchema(FruitSchema);
 
 
 //In the query this query looks for new fruits that have appear in the DB
-Fruit.find({'state': 'start'}).observe({
-		added: fruitStateMachine
-});
+  `Fruit.find({'state': 'start'}).observe({ added: fruitStateMachine });`
 
 //initiate with "db.fruit.insert({_id:'apple', state:'start'})""
